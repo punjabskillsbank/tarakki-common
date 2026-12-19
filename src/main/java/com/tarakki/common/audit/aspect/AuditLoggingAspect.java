@@ -6,7 +6,6 @@ import com.tarakki.common.audit.kafka.AuditKafkaProducer;
 import com.tarakki.common.security.CurrentMember;
 import tools.jackson.databind.ObjectMapper;
 import jakarta.persistence.EntityManager;
-import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.aspectj.lang.ProceedingJoinPoint;
 import org.aspectj.lang.annotation.Around;
